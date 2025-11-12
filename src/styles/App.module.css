@@ -1,0 +1,65 @@
+.container {
+  min-height: 100vh;
+  width: 100vw;
+  background: linear-gradient(to bottom right, #8d44d1, #3b82f6, #c03fe1);
+  background: -webkit-linear-gradient(to bottom right, #8d44d1, #3b82f6, #c03fe1);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1rem;
+  gap: 1rem;
+  box-sizing: border-box;
+}
+
+.formContainer {
+  padding: 30px;
+  max-width: 440px;
+  min-height: 372px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  background-color: #fff;
+  border-radius: 25px;
+  box-sizing: border-box;
+}
+
+.logoContainer {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #212121;
+  gap: 0.5rem;
+}
+
+.logo {
+  width: 15px;
+  height: 15px;
+  background: white;
+  border: 7px solid #2a25bc;
+  border-radius: 50%;
+}
+
+.textForm {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: #212121;
+}
+
+@media (max-width: 480px) {
+  .formContainer {
+    width: 90%;
+    padding: 20px;
+  }
+}
+
+
+
+
+
